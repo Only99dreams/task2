@@ -184,7 +184,7 @@ async function reconcile(provider, Payment) {
 // 5. TEST / DEMO RUNNER
 // ==========================================
 async function runDemo() {
-  const MONGO_URI = process.env.MONGO_URI || 'mongodb+srv://socialgenie8_db_user:hRAxqf6yR3Xu75Id@cluster0.hhbwog5.mongodb.net/task2?retryWrites=true&w=majority&tls=true&tlsAllowInvalidCertificates=false';
+  const MONGO_URI = process.env.MONGO_URI 
   
   console.log('🔗 Connecting to MongoDB...');
   await mongoose.connect(MONGO_URI);
