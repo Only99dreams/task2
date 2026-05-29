@@ -1,0 +1,17 @@
+{
+  "name": "payment-module",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "payment-system.js",
+  "scripts": {
+    "start": "node payment-system.js",
+    "test": "node payment-system.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mongoose": "^8.0.0"
+  }
+}
